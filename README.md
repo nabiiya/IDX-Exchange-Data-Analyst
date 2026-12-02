@@ -119,6 +119,9 @@ Key visualizations include:
 
 The dashboard supports geographic and property subtype filtering for more targeted market analysis.
 
+![Market Analysis Dashboard](images/market_analysis.png)
+_Preliminary dashboard preview — final data validation in progress._
+
 ### California Real Estate | Competitive Analysis
 
 An interactive dashboard designed to evaluate real estate agent and brokerage performance and geographic market activity.
@@ -134,6 +137,9 @@ Key visualizations include:
 - Listing agent performance: selling speed versus pricing outcome
 
 The dashboard includes geographic, property subtype, and date filters to support competitive market analysis.
+
+![Competitive Analysis Dashboard](images/competitive_analysis.png)
+_Preliminary dashboard preview — final data validation in progress._
 
 ## Project Setup
 
