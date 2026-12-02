@@ -126,7 +126,7 @@ market_summary = sold[market_fields].describe(
     percentiles=[0.25, 0.50, 0.75, 0.90, 0.95, 0.99]
 )
 
-display(market_summary)
+print(market_summary)
 
 # Create histograms and boxplots
 for column in market_fields:
@@ -167,10 +167,10 @@ print("Year built after 2026:",
 
 # Review columns with over 90% missing data
 print("\nSold columns above 90% missing:")
-display(sold_high_missing)
+print(sold_high_missing)
 
 print("\nListing columns above 90% missing:")
-display(listing_high_missing)
+print(listing_high_missing)
 
 # Keep important fields even if they contain missing values
 core_fields = [
@@ -221,7 +221,7 @@ if "CountyOrParish" in sold.columns:
     )["ClosePrice"].median().sort_values(ascending=False)
 
     print("\nMedian sold price by county:")
-    display(county_prices.head(10))
+    print(county_prices.head(10))
 
 
 # In[9]:

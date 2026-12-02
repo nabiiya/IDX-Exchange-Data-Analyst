@@ -1,7 +1,37 @@
+
+# Confidential data and generated outputs
 data/
 output/
 reports/
-.ipynb_checkpoints/
-__pycache__/
-.env\
+tableau/
+*.csv
+*.xlsx
+*.parquet
+*.hyper
+*.twb
+*.twbx
+
+# Internal internship documents
+IDX_Exchange_Intern_Handbook*
+*.docx
+
+# Jupyter notebooks
 *.ipynb
+.ipynb_checkpoints/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+desktop.ini
+Thumbs.db
+.DS_Store

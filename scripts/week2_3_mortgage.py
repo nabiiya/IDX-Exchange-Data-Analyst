@@ -26,7 +26,7 @@ mortgage["rate_30yr_fixed"] = pd.to_numeric(
 )
 
 print("Mortgage records:", len(mortgage))
-display(mortgage.head())
+print(mortgage.head())
 
 
 # In[2]:
@@ -41,7 +41,7 @@ mortgage_monthly = mortgage.groupby(
 )["rate_30yr_fixed"].mean().reset_index()
 
 print("Monthly mortgage rates:")
-display(mortgage_monthly.tail(12))
+print(mortgage_monthly.tail(12))
 
 
 # In[3]:
@@ -84,11 +84,11 @@ print("Sold row count matches:", len(sold) == len(sold_with_rates))
 print("Listing row count matches:", len(listings) == len(listings_with_rates))
 
 # Preview the results
-display(sold_with_rates[
+print(sold_with_rates[
     ["CloseDate", "year_month", "ClosePrice", "rate_30yr_fixed"]
 ].head())
 
-display(listings_with_rates[
+print(listings_with_rates[
     ["ListingContractDate", "year_month", "ListPrice", "rate_30yr_fixed"]
 ].head())
 
